@@ -35,7 +35,7 @@ public:
         ListNode* first = head;
         ListNode* second = newhead;
         while(second != NULL){
-            if(first == NULL || first->val != second->val ){
+            if( first->val != second->val ){
                 reverseLL(newhead);
                 return false;
             }
